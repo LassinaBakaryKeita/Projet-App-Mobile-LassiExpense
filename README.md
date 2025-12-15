@@ -344,7 +344,7 @@ Ce projet est open source et les contributions sont les bienvenues. Pour contrib
 
 Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 
-## 👥 Auteurs
+## 👥 Auteur
 
 - **Lassina Bakary Keita** - Développeur principal
 
