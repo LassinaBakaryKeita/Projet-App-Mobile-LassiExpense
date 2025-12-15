@@ -1,37 +1,3 @@
-/*import 'package:flutter/foundation.dart';
-
-class BudgetModel extends ChangeNotifier {
- final List<Map<String, dynamic>> _budgets = [];
-
-  List<Map<String, dynamic>> get budgets => List.from(_budgets);
-
-  void addBudget(Map<String, dynamic> newBudget) {
-    _budgets.add(newBudget);
-    notifyListeners();
-  }
-
-  void updateBudget(int index, Map<String, dynamic> updatedBudget) {
-    if (index >= 0 && index < _budgets.length) {
-      _budgets[index] = updatedBudget;
-      notifyListeners();
-    }
-  }
-
-  void deleteBudget(int index) {
-    if (index >= 0 && index < _budgets.length) {
-      _budgets.removeAt(index);
-      notifyListeners();
-    }
-  }
-
-  void clearBudgets() {
-    _budgets.clear();
-    notifyListeners();
-  }
-}*/
-
-
-
 import 'package:flutter/foundation.dart';
 
 class BudgetModel extends ChangeNotifier {

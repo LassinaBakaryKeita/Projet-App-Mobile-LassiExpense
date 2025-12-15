@@ -18,7 +18,7 @@ class MyBudgetsPage extends StatefulWidget {
 }
 
 class _MyBudgetsPageState extends State<MyBudgetsPage> {
-  // Variables traduites pour le filtrage des budgets
+  // Variables pour le filtrage des budgets
   List<Map<String, dynamic>> budgetsFiltres = [];
   TextEditingController controleurRecherche = TextEditingController();
   String categorieSelectionnee = "Toutes les catégories";
@@ -294,7 +294,7 @@ class _MyBudgetsPageState extends State<MyBudgetsPage> {
                       SizedBox(height: 12),
 
                       // Dropdown de sélection de catégorie
-                      Container(
+                       Container(
                         width: double.infinity,
                         padding: EdgeInsets.symmetric(horizontal: 12),
                         decoration: BoxDecoration(
@@ -320,7 +320,7 @@ class _MyBudgetsPageState extends State<MyBudgetsPage> {
                     ],
                   ),
                 ),
-
+                      
                 // Liste des budgets filtrés
                 Expanded(
                   child: Padding(

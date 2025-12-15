@@ -2,9 +2,9 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:lassi_expense/models/budget_model.dart';
-import 'package:lassi_expense/models/user_model.dart'; // Import ajouté
+import 'package:lassi_expense/models/user_model.dart'; 
 import 'package:lassi_expense/pages/main_navigation.dart';
-import 'package:lassi_expense/pages/home_page.dart'; // Import ajouté
+import 'package:lassi_expense/pages/home_page.dart'; 
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

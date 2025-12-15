@@ -1,63 +1,3 @@
-/*import 'package:flutter/material.dart';
-import 'package:lassi_expense/pages/home_page.dart';
-import 'package:lassi_expense/pages/my_budgets_page.dart';
-import 'package:lassi_expense/pages/dashboard_page.dart';
-
-class MainNavigation extends StatefulWidget {
-  const MainNavigation({super.key});
-
-  @override
-  State<MainNavigation> createState() => _MainNavigationState();
-}
-
-class _MainNavigationState extends State<MainNavigation> {
-  int _selectedIndex = 1;
-
-  final List<Widget> _pages = [
-    Homepage(),
-    MyBudgetsPage(),
-    DashboardPage(),
-  ];
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      body: IndexedStack(
-        index: _selectedIndex,
-        children: _pages,
-      ),
-      bottomNavigationBar: BottomNavigationBar(
-        backgroundColor: Color(0xFF482f66),
-        items: [
-          BottomNavigationBarItem(
-            icon: Icon(Icons.home),
-            label: "Accueil",
-          ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.attach_money),
-            label: "Mes budgets",
-          ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.dashboard_customize_outlined),
-            label: "Tableau de Bord",
-          ),
-        ],
-        selectedItemColor: Colors.green,
-        unselectedItemColor: Colors.grey,
-        currentIndex: _selectedIndex,
-        onTap: (index) {
-          setState(() {
-            _selectedIndex = index;
-          });
-        },
-      ),
-    );
-  }
-}*/
-
-
-
-
 import 'package:flutter/material.dart';
 import 'package:lassi_expense/pages/home_page.dart';
 import 'package:lassi_expense/pages/my_budgets_page.dart';
@@ -89,7 +29,7 @@ class _MainNavigationState extends State<MainNavigation> {
         index: indexSelectionne,
         children: pages,
       ),
-      
+
       // Barre de navigation inférieure
       bottomNavigationBar: BottomNavigationBar(
         backgroundColor: Color(0xFF482f66),
