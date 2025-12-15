@@ -346,16 +346,8 @@ Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 
 ## 👥 Auteurs
 
-- **Lassina** - Développeur principal
-- **Contributors** - Liste des contributeurs
+- **Lassina Bakary Keita** - Développeur principal
 
-## 🙏 Remerciements
-
-- **Flutter Team** pour le framework exceptionnel
-- **Communauté Provider** pour la gestion d'état
-- **Tous les testeurs** pour leurs retours précieux
-
----
 
 **LassiExpense** - Prenez le contrôle de vos finances, simplement et efficacement. 💰📊✨
 
